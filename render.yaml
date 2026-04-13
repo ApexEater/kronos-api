@@ -1,0 +1,12 @@
+# Render.com deployment config (free tier available)
+services:
+  - type: web
+    name: kronos-api
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: uvicorn app.main:app --host 0.0.0.0 --port $PORT
+    envVars:
+      - key: KRONOS_MODEL_SIZE
+        value: base
+      - key: ALLOWED_ORIGINS
+        value: https://your-frontend.vercel.app

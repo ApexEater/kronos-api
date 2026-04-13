@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+yfinance
+pandas
+numpy
+torch
+transformers
+pydantic
+python-dotenv
+httpx
